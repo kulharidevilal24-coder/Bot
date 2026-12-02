@@ -3,7 +3,7 @@ import telebot
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 from dotenv import load_dotenv
 
-from database import init_db, add_user, list_projects, get_project, delete_project
+from database import init_db, add_user, list_projects, get_project 
 from hosting import upload_project_file, start_project, stop_project, restart_project, project_status, project_logs, project_resources
 
 load_dotenv()
